@@ -33,3 +33,4 @@ const uploadOnCloudinary = async (localFilePath) =>{
         
     }
 } 
+export {cloudinary,uploadOnCloudinary}
